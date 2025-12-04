@@ -1,0 +1,4 @@
+[1127/091412.385:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:108] CreateFile: Det går inte att hitta filen. (0x2)
+[1202/101459.434:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:108] CreateFile: Det går inte att hitta filen. (0x2)
+[1202/101640.315:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:108] CreateFile: Det går inte att hitta filen. (0x2)
+[1204/084355.968:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:108] CreateFile: Det går inte att hitta filen. (0x2)

@@ -1,0 +1,46 @@
+body {
+    font-size: 1.2rem;
+    font-family: sans-serif;
+}
+
+.wrapper {
+    max-width: 65ch;
+    margin-inline: auto;
+    padding-top: 2rem;
+    background-color: rgb(179, 179, 203);
+    padding: 1rem;
+
+}
+
+img {
+    max-width: 100%;
+    width:100%
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+
+li > p {
+    background-color: white;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.image-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+
+}
+
+.image-list > li {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 15rem;
+}
+
