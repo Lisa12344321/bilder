@@ -1,13 +1,19 @@
 body {
     font-size: 1.2rem;
     font-family: sans-serif;
+    background-color: rgb(12, 12, 31);
+}
+
+h1 {
+    color: rgb(59, 185, 207);
+    text-align: center;
 }
 
 .wrapper {
-    max-width: 65ch;
+    max-width: 85ch;
     margin-inline: auto;
     padding-top: 2rem;
-    background-color: rgb(179, 179, 203);
+    background-color: rgb(24, 24, 58);
     padding: 1rem;
 
 }
@@ -24,10 +30,14 @@ ul {
 
 
 
-li > p {
-    background-color: white;
+li > h1 {
+    
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
+    padding-left: 0.5rem;
+    background-color: rgb(61, 29, 124);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
 }
 
 .image-list {
@@ -44,3 +54,12 @@ li > p {
     flex-basis: 15rem;
 }
 
+.ul {
+    color: rgb(59, 185, 207);
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.5rem;
+    background-color: rgb(61, 29, 124);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+}
